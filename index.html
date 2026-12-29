@@ -312,7 +312,6 @@
                     },
                     { target: '.section-01 .intro .mark', draw: (b) => smooth(window.innerWidth < 768 ? underLine(b, -2) : doubleLine(b, 6)) },
                     { target: '.section-01 .intro .mark-02', draw: (b) => smooth(handLoop(b, 2, 2)) },
-                    { target: '.section-02 .inner h2 .mark', draw: (b) => smooth(handLoop(b, 8, 14)) },
                     {
                         target: '.section-03 h2 .mark',
                         host: 'main',
@@ -516,37 +515,63 @@
                         <p class="intro">작은 아이디어를 연결해 하나의 경험을 만듭니다.<br>기획에서 디자인으로, 디자인에서 코드로.<br><span class="mark">끊김 없이 잇는</span> 웹디자이너·퍼블리셔 <span class="mark-02">김소원</span>입니다.</p>
                         <p class="sub">음악을 하던 시간, 서비스 현장에서 사람을 만나던 11년, 그리고 웹을 만드는 지금.<br>서로 다른 점들이 이어져 지금의 제가 되었습니다.</p>
                     </div>
-                </div>
-            </section>
-
-            <section class="section-02" aria-labelledby="quote_title">
-                <div class="inner">
-                    <h2 class="reveal" id="quote_title"><em>“Sowon, the <span class="mark">Dot Connector</span>.”</em></h2>
-                    <p class="reveal">흩어진 점을 이어 하나의 화면으로 완성하는 퍼블리셔입니다.</p>
-
-                    <div class="check_wrap reveal">
-                        <div class="check_box">
-                            <h3>Skills</h3>
-                            <ul>
-                                <li>HTML5 · 웹 접근성</li>
-                                <li>CSS · SCSS · 반응형</li>
-                                <li>JavaScript · jQuery</li>
-                                <li>GSAP · ScrollTrigger</li>
-                                <li>Figma · Photoshop</li>
-                                <li>Illustrator</li>
-                            </ul>
+                    <div class="about_media reveal">
+                        <div class="video_box">
+                            <video class="pc" controls preload="none" playsinline poster="img/sowon_pc.jpg" src="img/sowon_pc.mp4">이 브라우저는 영상 재생을 지원하지 않습니다.</video>
+                            <video class="mobile" controls preload="none" playsinline poster="img/sowon_mobile.jpg" src="img/sowon_mobile.mp4">이 브라우저는 영상 재생을 지원하지 않습니다.</video>
                         </div>
-                        <div class="check_box">
-                            <h3><span class="pill">Strengths</span></h3>
-                            <ul>
-                                <li>디자인부터 퍼블리싱까지 가능</li>
-                                <li>실무 메일 발송·상세페이지 게시 경험</li>
-                                <li>사용자가 불편한 부분을 찾아 개선</li>
-                                <li>맡은 작업은 끝까지 완성하는 끈기</li>
-                            </ul>
+                        <div class="timeline">
+                            <div class="timeline_group">
+                                <h3>Education</h3>
+                                <ol>
+                                    <li><span class="year">2016</span><p>부산예술대학교 실용음악과 졸업</p></li>
+                                    <li><span class="year">2014</span><p>양산여자고등학교 졸업</p></li>
+                                </ol>
+                            </div>
+                            <div class="timeline_group">
+                                <h3>Experience</h3>
+                                <ol>
+                                    <li><span class="year">2026.03 - 10</span><p>(주)비즈폼 디자인팀 소속 근무</p></li>
+                                    <li><span class="year">2020.11 - 2025.03</span><p>유통 분야 근무<br>신세계인터네셔널 SSG.COM, 쿠팡물류센터</p></li>
+                                    <li><span class="year">2014.07 - 2020.06</span><p>서비스직 근무<br>롯데리아, 스파오, 롯데백화점, 맥도날드, 쥬씨 등</p></li>
+                                </ol>
+                            </div>
+                            <div class="timeline_group">
+                                <h3>Activities</h3>
+                                <ol>
+                                    <li><span class="year">2025</span><p>그린컴퓨터아카데미 UI/UX 반응형 웹디자인 &amp; 웹퍼블리셔 양성과정 수료</p></li>
+                                    <li><span class="year">2020.12</span><p>부산영상위원회 부산아시아영화학교 영화음악심화과정 수료</p></li>
+                                    <li><span class="year">2016.01</span><p>부산문화재단 음향기기 세팅·운영 실습과정 수료</p></li>
+                                    <li><span class="year">2015.06</span><p>부경대학교 대학가요제 동상 수상</p></li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="about_foot">
+                            <div class="skill_box">
+                                <h3>Skills</h3>
+                                <ul>
+                                    <li><img src="img/2html5.svg" alt="" loading="lazy"><span>HTML5</span></li>
+                                    <li><img src="img/css3.png" alt="" loading="lazy"><span>CSS</span></li>
+                                    <li><img src="img/2scss.png" alt="" loading="lazy"><span>SCSS</span></li>
+                                    <li><img src="img/2js.svg" alt="" loading="lazy"><span>JavaScript</span></li>
+                                    <li><img src="img/2jquery.svg" alt="" loading="lazy"><span>jQuery</span></li>
+                                    <li><img src="img/gsap.svg" alt="" loading="lazy"><span>GSAP</span></li>
+                                    <li><img src="img/2figma.png" alt="" loading="lazy"><span>Figma</span></li>
+                                    <li><img src="img/2ps.png" alt="" loading="lazy"><span>Photoshop</span></li>
+                                    <li><img src="img/2ai.png" alt="" loading="lazy"><span>Illustrator</span></li>
+                                </ul>
+                            </div>
+                            <div class="resume_folder">
+                                <div class="folder_box">
+                                    <span class="folder_back" aria-hidden="true"></span>
+                                    <span class="resume_paper" aria-hidden="true"></span>
+                                    <span class="folder_front" aria-hidden="true"></span>
+                                    <a class="folder_trigger" href="img/kim-sowon-resume.pdf" target="_blank" rel="noopener">이력서보기</a>
+                                </div>
+                                <span class="folder_name" aria-hidden="true">이력서보기</span>
+                            </div>
                         </div>
                     </div>
-
                 </div>
             </section>
 

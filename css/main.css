@@ -29,7 +29,6 @@ svg.deco_line path {
 }
 
 .main .section-01,
-.main .section-02,
 .main .section-04 {
     position: relative;
 }
@@ -364,7 +363,7 @@ svg.deco_line path {
     gap: 40px;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 180px var(--pad);
+    padding: 120px var(--pad);
 }
 
 .main .section-01 .inner h2 {
@@ -397,56 +396,248 @@ svg.deco_line path {
     font-size: 15px;
 }
 
-.main .section-02 .inner {
-    max-width: 900px;
+.main .section-01 .inner .about_media {
+    display: grid;
+    grid-column: 1 / -1;
+    gap: 56px;
+    margin-top: 24px;
+}
+
+.main .section-01 .inner .about_media .video_box {
+    width: 100%;
+    max-width: 880px;
     margin: 0 auto;
-    padding: 120px var(--pad) 180px;
-    text-align: center;
 }
 
-.main .section-02 .inner h2 {
-    margin-bottom: 16px;
-    font-family: var(--serif);
-    font-weight: 400;
-    font-size: clamp(40px, 5vw, 72px);
-    line-height: 1.1;
+.main .section-01 .inner .about_media .video_box video {
+    display: block;
+    width: 100%;
+    border-radius: 4px;
+    background: #000;
 }
 
-.main .section-02 .inner > p {
-    font-family: var(--serif);
-    font-size: 24px;
+.main .section-01 .inner .about_media .video_box video.mobile {
+    display: none;
 }
 
-.main .section-02 .inner .check_wrap {
-    display: flex;
-    justify-content: center;
-    margin: 80px 0 60px;
-    text-align: left;
+.main .section-01 .inner .about_media .timeline {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 56px;
 }
 
-.main .section-02 .inner .check_wrap .check_box {
-    padding: 0 56px;
-}
-
-.main .section-02 .inner .check_wrap .check_box + .check_box {
-    border-left: 1px solid var(--black);
-}
-
-.main .section-02 .inner .check_wrap .check_box h3 {
+.main .section-01 .inner .about_media .timeline .timeline_group h3 {
     margin-bottom: 20px;
     font-family: var(--serif);
     font-weight: 400;
-    font-size: 28px;
+    font-size: 24px;
 }
 
-.main .section-02 .inner .check_wrap .check_box li {
-    margin-bottom: 6px;
-    font-size: 15px;
+.main .section-01 .inner .about_media .about_foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 32px;
+    padding-top: 40px;
+    border-top: 1px solid var(--black);
 }
 
-.main .section-02 .inner .check_wrap .check_box li::before {
-    content: '✓';
-    margin-right: 10px;
+.main .section-01 .inner .about_media .skill_box h3 {
+    margin-bottom: 16px;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.main .section-01 .inner .about_media .skill_box ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 24px;
+}
+
+.main .section-01 .inner .about_media .skill_box li {
+    width: 64px;
+    text-align: center;
+}
+
+.main .section-01 .inner .about_media .skill_box li img {
+    width: 44px;
+    height: 44px;
+    margin: 0 auto 8px;
+    object-fit: contain;
+}
+
+.main .section-01 .inner .about_media .skill_box li span {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder {
+    --ff-w: 64px;
+    --ff-h: 42px;
+    --ff-r: 5px;
+    --ff-tab: 7px;
+    --ff-back: #E2A400;
+    --ff-front: #FFC928;
+    --ff-angle: 34deg;
+    --ff-rest: 16deg;
+    --ff-open: 520ms;
+    --ff-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    position: relative;
+    flex: none;
+    width: var(--ff-w);
+    padding-top: var(--ff-tab);
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder .folder_box {
+    position: relative;
+    width: var(--ff-w);
+    height: var(--ff-h);
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder .folder_back {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    border-radius: var(--ff-r);
+    background: var(--ff-back);
+    transform: perspective(600px) rotateX(8deg);
+    transform-origin: 50% 100%;
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder .folder_back::before {
+    content: "";
+    position: absolute;
+    top: calc(-1 * var(--ff-tab));
+    left: 0;
+    width: 42%;
+    height: calc(var(--ff-tab) + var(--ff-r));
+    border-radius: var(--ff-r) var(--ff-r) 0 0;
+    background: inherit;
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder .resume_paper {
+    position: absolute;
+    left: 7px;
+    right: 7px;
+    top: 12px;
+    height: 24px;
+    z-index: 1;
+    border-radius: 2px;
+    background: repeating-linear-gradient(180deg, transparent 0 5px, rgba(17, 0, 78, 0.18) 5px 6px) 4px 6px / calc(100% - 8px) 14px no-repeat, #fff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+    transition: transform var(--ff-open) var(--ff-ease-out);
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder .folder_front {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    height: 76%;
+    border-radius: var(--ff-r);
+    background: linear-gradient(180deg, color-mix(in srgb, var(--ff-front) 80%, #fff), var(--ff-front) 60%);
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.28);
+    transform: perspective(600px) rotateX(calc(-1 * var(--ff-rest)));
+    transform-origin: 50% 100%;
+    transition: transform var(--ff-open) var(--ff-ease-out);
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder .folder_trigger {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 3;
+    display: block;
+    height: 76%;
+    border-radius: var(--ff-r);
+    color: transparent;
+    font-size: 0;
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder .folder_trigger:focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: 3px;
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder:hover .resume_paper,
+.main .section-01 .inner .about_media .about_foot .resume_folder:focus-within .resume_paper {
+    transform: translateY(-18px) rotate(-4deg);
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder:hover .folder_front,
+.main .section-01 .inner .about_media .about_foot .resume_folder:focus-within .folder_front {
+    transform: perspective(600px) rotateX(calc(-1 * var(--ff-angle)));
+}
+
+.main .section-01 .inner .about_media .about_foot .resume_folder .folder_name {
+    display: block;
+    margin-top: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .main .section-01 .inner .about_media .about_foot .resume_folder .resume_paper,
+    .main .section-01 .inner .about_media .about_foot .resume_folder .folder_front {
+        transition: none;
+    }
+}
+
+.main .section-01 .inner .about_media .timeline ol {
+    position: relative;
+    padding-left: 28px;
+}
+
+.main .section-01 .inner .about_media .timeline ol::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 10px;
+    bottom: 10px;
+    border-left: 1px solid var(--red);
+}
+
+.main .section-01 .inner .about_media .timeline li {
+    position: relative;
+    padding: 0 0 22px;
+}
+
+.main .section-01 .inner .about_media .timeline li::before {
+    content: "";
+    position: absolute;
+    left: -28px;
+    top: 7px;
+    width: 9px;
+    height: 9px;
+    border: 1px solid var(--red);
+    border-radius: 50%;
+    background: var(--white);
+    transition: background 0.2s;
+}
+
+.main .section-01 .inner .about_media .timeline li:hover::before {
+    background: var(--red);
+}
+
+.main .section-01 .inner .about_media .timeline li .year {
+    display: block;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.4;
+    color: var(--red);
+}
+
+.main .section-01 .inner .about_media .timeline li p {
+    font-size: 14px;
+    line-height: 1.6;
 }
 
 .main .section-03 {
@@ -1510,14 +1701,29 @@ svg.deco_line path {
         padding: 120px var(--pad);
     }
 
-    .main .section-02 .inner .check_wrap {
-        flex-direction: column;
-        gap: 40px;
-        align-items: center;
+    .main .section-01 .inner .about_media {
+        gap: 48px;
     }
 
-    .main .section-02 .inner .check_wrap .check_box + .check_box {
-        border-left: 0;
+    .main .section-01 .inner .about_media .timeline {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .main .section-01 .inner .about_media .about_foot {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .main .section-01 .inner .about_media .video_box video.pc {
+        display: none;
+    }
+
+    .main .section-01 .inner .about_media .video_box video.mobile {
+        display: block;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
     }
 
     .main .section-04 .inner,
